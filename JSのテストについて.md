@@ -19,6 +19,7 @@ wrapper.find('[data-identifier="OrgPreXxxx"]')
 ```
 
 ## molecule/atomの要素を取得する場合
+moleculeまたはatomの要素に付与されるdata-identifier属性は、親要素のdata-identifierをスラッシュ区切りで含みます。
 ```
 wrapper.find('[data-identifier="OrgPreXxxx/XxxxXxxx"]')
 ```
