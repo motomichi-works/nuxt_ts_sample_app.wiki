@@ -31,6 +31,7 @@ wrapper.find('[data-identifier="OrgPreXxxx/XxxxXxxx"]')
 - find
 - findComponent
 
+vue-test-utils公式: https://vue-test-utils.vuejs.org/ja/
 
 
 
