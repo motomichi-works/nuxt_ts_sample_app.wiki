@@ -26,12 +26,10 @@ wrapper.find('[data-identifier="OrgPreXxxx/XxxxXxxx"]')
 
 # その他
 
-要素の取得やコンポーネントの取得について、詳しくはvue-test-utils公式ドキュメントの以下の項を参照してください。
+要素の取得やコンポーネントの取得について、詳しくはvue-test-utils公式ドキュメント( https://vue-test-utils.vuejs.org/ja/ )の以下の項を参照してください。
 
 - find
 - findComponent
-
-vue-test-utils公式: https://vue-test-utils.vuejs.org/ja/
 
 
 
